@@ -1,4 +1,4 @@
-package com.manchesterbingomapclub
+package com.manchester.bingo.map.club
 
 import android.app.Application
 import com.facebook.react.PackageList

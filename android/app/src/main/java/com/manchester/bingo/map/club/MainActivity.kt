@@ -1,4 +1,4 @@
-package com.manchesterbingomapclub
+package com.manchester.bingo.map.club
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
